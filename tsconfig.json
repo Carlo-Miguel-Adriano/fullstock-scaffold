@@ -2,5 +2,24 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": []
+  "references": [
+    {
+      "path": "./apps/api-e2e"
+    },
+    {
+      "path": "./apps/api"
+    },
+    {
+      "path": "./apps/cms-e2e"
+    },
+    {
+      "path": "./apps/cms"
+    },
+    {
+      "path": "./apps/frontend-next-ssg-e2e"
+    },
+    {
+      "path": "./apps/frontend-next-ssg"
+    }
+  ]
 }
